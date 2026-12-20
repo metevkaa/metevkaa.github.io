@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.metevka.releases",
+      "sha256_cert_fingerprints": [
+        "FC:47:A9:FA:E5:05:D8:E7:AA:1B:00:9C:BB:9C:FE:A4:C8:8E:41:20:E4:49:FC:00:5D:12:75:75:64:E9:0E:B8",
+        "4A:8B:F7:C2:20:E8:D6:3E:02:A5:4A:EB:FE:11:09:88:19:C7:6B:37:50:60:AE:CE:61:C3:76:1D:3C:C9:4A:3A"
+      ]
+    }
+  }
+]
