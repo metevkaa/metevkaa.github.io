@@ -5,10 +5,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "org.metevka.releases",
+      "package_name": "org.mirokyhub.app",
       "sha256_cert_fingerprints": [
-        "FC:47:A9:FA:E5:05:D8:E7:AA:1B:00:9C:BB:9C:FE:A4:C8:8E:41:20:E4:49:FC:00:5D:12:75:75:64:E9:0E:B8",
-        "4A:8B:F7:C2:20:E8:D6:3E:02:A5:4A:EB:FE:11:09:88:19:C7:6B:37:50:60:AE:CE:61:C3:76:1D:3C:C9:4A:3A"
+        "09:1E:34:D2:CF:A9:01:EC:69:14:79:6B:7A:BB:E7:5A:CF:FE:4F:27:96:1B:75:E6:43:31:A2:FA:CB:43:65:70"
       ]
     }
   }
